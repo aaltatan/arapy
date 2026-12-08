@@ -1,3 +1,8 @@
+---
+title: Arabic numbers to words (tafqeet), digits and dates in Python
+description: Convert numbers and money to Arabic words (تفقيط) with correct gender and plurals, plus Arabic digits, normalization, sorting, ordinals and Hijri dates in Python.
+---
+
 # arapy
 
 **Strongly typed Arabic text, number and date tools for Python.**
