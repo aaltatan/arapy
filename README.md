@@ -1,5 +1,7 @@
 # arapy
 
+![arapy banner](https://raw.githubusercontent.com/aaltatan/arapy/main/.github/social-preview.png)
+
 [![PyPI](https://img.shields.io/pypi/v/arapy)](https://pypi.org/project/arapy/)
 [![Python](https://img.shields.io/pypi/pyversions/arapy)](https://pypi.org/project/arapy/)
 [![CI](https://github.com/aaltatan/arapy/actions/workflows/ci.yml/badge.svg)](https://github.com/aaltatan/arapy/actions/workflows/ci.yml)
