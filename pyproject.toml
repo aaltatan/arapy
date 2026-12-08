@@ -1,6 +1,6 @@
 [project]
 name = "arapy"
-version = "0.1.0"
+version = "0.1.1"
 description = "Strongly typed Arabic text, number and date tools: tafqeet, digits, normalization, sorting, ordinals, dates and shaping."
 readme = "README.md"
 authors = [
